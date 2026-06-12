@@ -1,0 +1,6 @@
+{
+  "name": "Smart ToolBox Elite",
+  "description": "Premium corporate landing page and interactive utility suite developed by Quantum Software Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
